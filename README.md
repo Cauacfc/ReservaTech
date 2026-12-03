@@ -19,7 +19,7 @@ reservatech/
 - MySQL 8 ou superior em `localhost:3306` (**opcional**: só para `npm run start:mysql`; o padrão usa o banco H2 em memória)
 - Node.js 20 ou superior
 
-## Como rodar (igual ao vollmed)
+## Como rodar 
 
 Com o Java 17+ e o Node 20+ instalados, na pasta do projeto (a que tem este README):
 
