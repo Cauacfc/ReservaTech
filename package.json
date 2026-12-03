@@ -1,0 +1,19 @@
+{
+  "name": "reservatech",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ReservaTech - sistema de reservas de mesas em restaurantes (API Spring Boot + app React Native)",
+  "scripts": {
+    "postinstall": "npm --prefix reservatech-app install",
+    "start": "concurrently -k -n API,APP -c blue,green \"npm run api\" \"npm run web --prefix reservatech-app\"",
+    "start:mysql": "concurrently -k -n API,APP -c blue,green \"npm run api:mysql\" \"npm run web --prefix reservatech-app\"",
+    "api": "node scripts/api.js h2",
+    "api:mysql": "node scripts/api.js mysql",
+    "app": "npm start --prefix reservatech-app",
+    "web": "npm run web --prefix reservatech-app",
+    "test": "node scripts/api.js test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
